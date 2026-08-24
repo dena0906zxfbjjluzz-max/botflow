@@ -1,5 +1,5 @@
 export const WHATSAPP =
-  process.env.NEXT_PUBLIC_WHATSAPP ?? "51999999999";
+  process.env.NEXT_PUBLIC_WHATSAPP ?? "51964482914";
 export const WHATSAPP_MSG = encodeURIComponent(
   "Hola, quiero una demo gratis de BotFlow para mi negocio."
 );
