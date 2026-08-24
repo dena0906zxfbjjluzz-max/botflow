@@ -1,0 +1,22 @@
+<svg width="640" height="160" viewBox="0 0 640 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bf-bg" x1="16" y1="12" x2="128" y2="148">
+      <stop stop-color="#34d399"/>
+      <stop offset="1" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="bf-flow" x1="46" y1="58" x2="112" y2="98">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d1fae5"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="128" height="128" rx="36" fill="url(#bf-bg)"/>
+  <path d="M46 58c0-5.5 4.5-10 10-10h30c5.5 0 10 4.5 10 10v20c0 5.5-4.5 10-10 10H72l-12 10v-10H56c-5.5 0-10-4.5-10-10V58z" fill="white" fill-opacity="0.95"/>
+  <circle cx="66" cy="78" r="4" fill="#059669"/>
+  <circle cx="80" cy="78" r="4" fill="#059669"/>
+  <circle cx="94" cy="78" r="4" fill="#059669"/>
+  <path d="M98 98h15c2.8 0 5 2.2 5 5v3.8c0 2.1-1.7 3.7-3.8 3.7H108l-6.2 5v-5h-2.5c-2.8 0-5-2.2-5-5v-3.7c0-2.8 2.2-5 5-5z" fill="url(#bf-flow)" fill-opacity="0.95"/>
+  <path d="M106 44l10 5-10 5" stroke="white" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M116 49H96" stroke="white" stroke-width="4.5" stroke-linecap="round"/>
+  <text x="176" y="108" fill="#f3f4f6" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="72" font-weight="700">Bot</text>
+  <text x="318" y="108" fill="#34d399" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="72" font-weight="700">Flow</text>
+</svg>

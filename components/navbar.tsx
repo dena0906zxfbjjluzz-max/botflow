@@ -1,17 +1,13 @@
 import Link from "next/link";
+import { Logo } from "@/components/logo";
 import { WHATSAPP, WHATSAPP_MSG } from "@/lib/datos";
 
 export function Navbar() {
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-white/5 bg-surface-900/80 backdrop-blur-lg">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-        <Link href="/" className="flex items-center gap-2">
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-500 text-lg font-bold text-white">
-            B
-          </span>
-          <span className="font-display text-xl font-bold tracking-tight">
-            Bot<span className="text-brand-400">Flow</span>
-          </span>
+        <Link href="/" aria-label="BotFlow inicio">
+          <Logo size={38} />
         </Link>
         <nav className="hidden items-center gap-8 text-sm text-gray-400 md:flex">
           <a href="#servicios" className="transition hover:text-white">

@@ -16,6 +16,11 @@ export const metadata: Metadata = {
     title: "BotFlow — Automatiza tu negocio",
     description: "Bots profesionales para puestos, tiendas y vendedores online.",
     type: "website",
+    images: ["/logo-full.svg"],
+  },
+  icons: {
+    icon: [{ url: "/logo.svg", type: "image/svg+xml" }],
+    apple: [{ url: "/logo.svg", type: "image/svg+xml" }],
   },
 };
 

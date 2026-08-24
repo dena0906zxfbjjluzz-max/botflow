@@ -1,3 +1,4 @@
+import { Logo } from "@/components/logo";
 import { WHATSAPP, WHATSAPP_MSG } from "@/lib/datos";
 
 export function Cta() {
@@ -33,14 +34,7 @@ export function Footer() {
   return (
     <footer className="border-t border-white/5 py-12">
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-6 px-6 md:flex-row">
-        <div className="flex items-center gap-2">
-          <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-brand-500 text-sm font-bold text-white">
-            B
-          </span>
-          <span className="font-display font-bold">
-            Bot<span className="text-brand-400">Flow</span>
-          </span>
-        </div>
+        <Logo size={32} textClassName="text-base" />
         <p className="text-sm text-gray-500">
           © {new Date().getFullYear()} BotFlow. Automatización para negocios
           en LATAM.
