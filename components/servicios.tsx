@@ -3,8 +3,8 @@ import { mercados } from "@/lib/datos";
 export function Servicios() {
   return (
     <section id="servicios" className="py-20 md:py-28">
-      <div className="mx-auto max-w-6xl px-6">
-        <div className="mx-auto max-w-2xl text-center">
+      <div className="container-page">
+        <div className="mx-auto max-w-3xl text-center lg:max-w-none">
           <h2 className="font-display text-3xl font-bold md:text-4xl">
             Un bot para cada mercado
           </h2>

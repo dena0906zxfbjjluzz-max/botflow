@@ -3,7 +3,7 @@ import { faqs } from "@/lib/datos";
 export function Faq() {
   return (
     <section id="faq" className="py-20 md:py-28">
-      <div className="mx-auto max-w-3xl px-6">
+      <div className="container-page container-narrow">
         <h2 className="text-center font-display text-3xl font-bold md:text-4xl">
           Preguntas frecuentes
         </h2>

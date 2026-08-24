@@ -5,7 +5,7 @@ import { WHATSAPP, WHATSAPP_MSG } from "@/lib/datos";
 export function Navbar() {
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-white/5 bg-surface-900/80 backdrop-blur-lg">
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+      <div className="container-page flex items-center justify-between py-4">
         <Link href="/" aria-label="BotFlow inicio">
           <Logo size={38} />
         </Link>

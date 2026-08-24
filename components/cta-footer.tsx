@@ -4,7 +4,7 @@ import { WHATSAPP, WHATSAPP_MSG } from "@/lib/datos";
 export function Cta() {
   return (
     <section className="py-20">
-      <div className="mx-auto max-w-6xl px-6">
+      <div className="container-page">
         <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-brand-600 to-emerald-800 px-8 py-16 text-center md:px-16">
           <div className="absolute inset-0 grid-bg opacity-30" />
           <div className="relative">
@@ -33,7 +33,7 @@ export function Cta() {
 export function Footer() {
   return (
     <footer className="border-t border-white/5 py-12">
-      <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-6 px-6 md:flex-row">
+      <div className="container-page flex flex-col items-center justify-between gap-6 md:flex-row">
         <Logo size={32} textClassName="text-base" />
         <p className="text-sm text-gray-500">
           © {new Date().getFullYear()} BotFlow. Automatización para negocios

@@ -3,8 +3,8 @@ import { pasos } from "@/lib/datos";
 export function ComoFunciona() {
   return (
     <section id="como-funciona" className="border-y border-white/5 bg-surface-800/50 py-20 md:py-28">
-      <div className="mx-auto max-w-6xl px-6">
-        <div className="mx-auto max-w-2xl text-center">
+      <div className="container-page">
+        <div className="mx-auto max-w-3xl text-center lg:max-w-none">
           <h2 className="font-display text-3xl font-bold md:text-4xl">
             En marcha en 4 pasos
           </h2>
